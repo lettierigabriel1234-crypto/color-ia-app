@@ -1,0 +1,182 @@
+/* Wella Atelier AI - Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+:root {
+    /* Color Palette - Neutral & Technical */
+    --brand-main: #2C3E50;
+    /* Slate Blue/Grey */
+    --brand-accent: #95A5A6;
+    /* Silver */
+    --brand-bg: #F8F9FA;
+    /* Neutral Light Grey */
+    --brand-dark: #1C1C1C;
+    /* Charcoal */
+    --brand-border: #D1D8E0;
+
+    /* Technical Tones */
+    --tech-blue: #34495E;
+    --tech-silver: #273138;
+
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+
+    /* Effects */
+    --panel-bg: rgba(255, 255, 255, 1);
+    --shadow-technical: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--brand-bg);
+    color: var(--brand-dark);
+    line-height: 1.5;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.text-accent {
+    color: var(--brand-main);
+}
+
+/* Layout */
+.app-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 80px;
+    border-left: 1px solid var(--brand-border);
+    border-right: 1px solid var(--brand-border);
+}
+
+header {
+    padding: var(--spacing-lg);
+    background: var(--brand-dark);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.logo-container img {
+    height: 32px;
+}
+
+.logo-text {
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* Views */
+.view {
+    padding: var(--spacing-lg);
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Technical Buttons */
+.btn-technical {
+    background: var(--brand-main);
+    color: white;
+    border: none;
+    padding: var(--spacing-md);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    width: 100%;
+    margin-top: var(--spacing-lg);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.btn-technical:hover {
+    background: var(--brand-dark);
+}
+
+/* Modern Cards */
+.card {
+    background: white;
+    border: 1px solid var(--brand-border);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Navigation - Industrial Style */
+.main-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    background: var(--brand-dark);
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-around;
+    padding: var(--spacing-sm) 0;
+    z-index: 1000;
+}
+
+.nav-item {
+    color: #888;
+}
+
+.nav-item.active {
+    color: white;
+}
+
+.nav-icon {
+    font-size: 1.2rem;
+}
+
+.nav-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
